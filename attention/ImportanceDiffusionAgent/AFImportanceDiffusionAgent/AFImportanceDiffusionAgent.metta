@@ -92,7 +92,7 @@
         (
             (collapse (let ($atom $sti) 
                 (tradeList $atoms)
-                (setStis $atom $sti)
+                (setSti $atom $sti)
             ))
             (empty)
         )
